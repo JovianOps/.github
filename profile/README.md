@@ -2,6 +2,8 @@
 
 <img src="./logo.png" alt="JovianOps logo" width="160"/>
 
+ im gonna go to java with @fujincode so @fujincode takes over(bro acc)
+
 # JovianOps
 
 Pragmatic tooling for PHP and systems work. Open source.
