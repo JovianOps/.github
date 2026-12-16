@@ -2,7 +2,7 @@
 
 <img src="./logo.png" alt="JovianOps logo" width="160"/>
 
- im gonna go to java(java on indonesia not the language) with @fujincode so @fujincode takes over(bro acc)
+I WAMT CUDA RTX CUDA CUDA CUDA CUDA
 
 # JovianOps
 
