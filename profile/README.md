@@ -2,7 +2,7 @@
 
 <img src="./logo.png" alt="JovianOps logo" width="160"/>
 
- im gonna go to java with @fujincode so @fujincode takes over(bro acc)
+ im gonna go to java(java on indonesia not the language) with @fujincode so @fujincode takes over(bro acc)
 
 # JovianOps
 
