@@ -1,4 +1,3 @@
-<img src="./logo.png" alt="JovianOps logo: a figure in a black suit with a stone letter J for a head, holding the Earth between its hands" width="160">
 
 # JovianOps
 
